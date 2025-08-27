@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+.build/
+dist/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.coverage*
+htmlcov/
+.DS_Store
+.env
+.venv/
+venv/
+.env.local
+.env.*.local
+# IDE
+.vscode/
+.idea/
+*.swp
+# Mac
+*.DS_Store
+# Logs
+logs/
+*.log
+
